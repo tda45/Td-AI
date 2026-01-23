@@ -22,8 +22,8 @@ namespace TdAI_Proje
         // ====================================================
 
         // 🔑 API
-        private static readonly string ApiKey = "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"; 
-        private static readonly string ApiUrl = "https://api.groq.com/openai/v1/chat/completions";
+        private static readonly string ApiKey = "SİZİN API NIZ VARSA BURAYA EKLEYİN GİZLİLİK ÖNEMLİ"; 
+        private static readonly string ApiUrl = "BURAYA YAZ";
 
         // DEĞİŞKENLER
         private List<dynamic> sohbetGecmisiListesi = new List<dynamic>();
@@ -343,4 +343,5 @@ namespace TdAI_Proje
         private Icon OzelIconYap(Color c) { Bitmap bmp = new Bitmap(64, 64); using (Graphics g = Graphics.FromImage(bmp)) { g.Clear(Color.Transparent); using (Font f = new Font("Impact", 40, FontStyle.Bold)) using (Brush b = new SolidBrush(c)) { g.DrawString("T", f, b, 5, 0); } } return Icon.FromHandle(bmp.GetHicon()); }
         private Button StilButon(string text, int x, int y, int w, Color renk) { Button btn = new Button(); btn.Text = text; btn.Location = new Point(x, y); btn.Size = new Size(w, 35); btn.BackColor = renk; btn.ForeColor = Color.White; btn.FlatStyle = FlatStyle.Flat; btn.FlatAppearance.BorderSize = 0; return btn; }
     }
+
 }
